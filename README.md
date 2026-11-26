@@ -1,48 +1,76 @@
-# Security & CTF Cheatsheets
+<div align="center">
 
-A structured collection of quick-reference cheatsheets for CTF challenges, penetration testing, and web exploitation labs.
+# ⚡ Cheatsheets: Zero Fluff, Just Shells & Payloads
 
-## Repository Structure
+![Cybersecurity](https://img.shields.io/badge/Focus-OffSec_%26_CTF-0d1117?style=for-the-badge&logo=kalilinux&logoColor=557C94)
+![Status](https://img.shields.io/badge/Status-Locked_In-0d1117?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)
+![Maintainer](https://img.shields.io/badge/By-FK--NIAZIII-0d1117?style=for-the-badge&logo=github&logoColor=white)
+
+*No 10-page theory essays. Just the exact commands, payloads, and shortcuts needed when you're mid-lab, mid-CTF, or watching a WAF sleep on the job.*
+
+</div>
+
+---
+
+## 🕶️ The Arsenal
 
 ```text
-.
-├── README.md
-├── recon-and-networking/
-│   ├── nmap-scanning.md
-│   ├── ports-and-protocols.md
-│   ├── network-traffic-analysis.md
-│   └── osint-and-dns-recon.md
-├── web-and-sqli/
-│   ├── web-exploitation.md
-│   ├── sql-injection-ctf.md
-│   └── sqli-payloads-reference.md
-├── system-and-access/
-│   ├── linux-privesc.md
-│   ├── password-attacks.md
-│   └── shells-and-remote-access.md
-└── reference/
-    ├── ctf-tools-reference.md
-    └── glossary-and-misc-terms.md
+Cheatsheets/
+├── recon-and-networking/      # Nmap, ports, PCAPs & OSINT
+├── web-and-sqli/              # Web exploits, CTF SQLi & custom lab payloads
+├── system-and-access/         # Linux privesc, hash cracking & reverse shells
+└── reference/                 # CTF tools & security glossary
 ```
 
 ---
 
-## Recon & Networking
-- [Nmap Scanning](recon-and-networking/nmap-scanning.md) — Host discovery, port scan types, service/OS detection, and NSE scripts.
-- [Ports & Protocols](recon-and-networking/ports-and-protocols.md) — Common ports, services, and protocol notes.
-- [Network Traffic Analysis](recon-and-networking/network-traffic-analysis.md) — Packet capture inspection, Wireshark/tshark filters, and traffic analysis.
-- [OSINT & DNS Recon](recon-and-networking/osint-and-dns-recon.md) — DNS enumeration, WHOIS, and open-source intelligence techniques.
+## 🛰️ Recon & Networking
+*Map the target before throwing packets at it.*
 
-## Web & SQL Injection
-- [Web Exploitation](web-and-sqli/web-exploitation.md) — Common web vulnerabilities, enumeration, and exploitation techniques.
-- [SQL Injection (CTF)](web-and-sqli/sql-injection-ctf.md) — SQLite, blind out-of-band (MSSQL/Oracle), and CTF SQLi payloads.
-- [SQLi Payloads Reference](web-and-sqli/sqli-payloads-reference.md) — Custom DVWA/PortSwigger exploitation payloads and cross-DB SQLi syntax tables.
+| Cheatsheet | What's Inside |
+| :--- | :--- |
+| 🔍 [Nmap Scanning](recon-and-networking/nmap-scanning.md) | Host discovery, stealth/FIN/Xmas scans, timing flags & NSE scripts |
+| 🔌 [Ports & Protocols](recon-and-networking/ports-and-protocols.md) | Common ports, default services & what to poke first |
+| 🦈 [Network Traffic Analysis](recon-and-networking/network-traffic-analysis.md) | Wireshark / `tshark` filters & catching sus traffic in PCAPs |
+| 🌐 [OSINT & DNS Recon](recon-and-networking/osint-and-dns-recon.md) | DNS enum, WHOIS & passive recon tricks |
 
-## System & Access
-- [Linux Privilege Escalation](system-and-access/linux-privesc.md) — Enumeration, SUID/sudo checks, cron jobs, and privesc vectors.
-- [Password Attacks](system-and-access/password-attacks.md) — Brute-forcing, hash cracking, and wordlist techniques.
-- [Shells & Remote Access](system-and-access/shells-and-remote-access.md) — Reverse shells, shell stabilization, and remote access methods.
+---
 
-## Reference
-- [CTF Tools Reference](reference/ctf-tools-reference.md) — Quick reference for common CTF utilities and commands.
-- [Glossary & Misc Terms](reference/glossary-and-misc-terms.md) — Key security terminology and miscellaneous notes.
+## 🕸️ Web & SQL Injection
+*Making backends confess and databases fold.*
+
+| Cheatsheet | What's Inside |
+| :--- | :--- |
+| 💥 [Web Exploitation](web-and-sqli/web-exploitation.md) | Common web vulns, enumeration & exploitation patterns |
+| 💉 [SQL Injection (CTF)](web-and-sqli/sql-injection-ctf.md) | SQLite enum, blind OOB exfil (MSSQL `xp_dirtree` & Oracle `UTL_INADDR`) |
+| 🌶️ [SQLi Payloads Reference](web-and-sqli/sqli-payloads-reference.md) | Custom DVWA / PortSwigger payloads + Oracle, MSSQL, Postgres & MySQL cheat tables |
+
+---
+
+## 🐚 System & Access
+*Getting in, stabilizing the shell, and owning root.*
+
+| Cheatsheet | What's Inside |
+| :--- | :--- |
+| 🐧 [Linux Privilege Escalation](system-and-access/linux-privesc.md) | SUID binaries, `sudo -l`, cron jobs & local enum checklists |
+| 🔓 [Password Attacks](system-and-access/password-attacks.md) | Brute-forcing, hash cracking & wordlist workflows |
+| 🐚 [Shells & Remote Access](system-and-access/shells-and-remote-access.md) | Reverse shells, TTY upgrades & remote access one-liners |
+
+---
+
+## 📚 Reference
+*Quick lookups when your brain blanks mid-box.*
+
+| Cheatsheet | What's Inside |
+| :--- | :--- |
+| 🧰 [CTF Tools Reference](reference/ctf-tools-reference.md) | Fast command reference for go-to CTF utilities |
+| 📖 [Glossary & Misc Terms](reference/glossary-and-misc-terms.md) | Core infosec terms, acronyms & quick notes |
+
+---
+
+<div align="center">
+
+*Built by **Muhammad Faizan Khan (FK-NIAZIII)** — 4th-semester Cybersecurity student @ Air University Islamabad.*  
+*Also check out: [security-writeups](https://github.com/Faizan-Niazi/security-writeups) 💀*
+
+</div>
