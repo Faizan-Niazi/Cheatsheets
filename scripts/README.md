@@ -22,4 +22,5 @@ scripts/
 
 | Script | Category | Purpose | Dependencies |
 | :--- | :--- | :--- | :--- |
-| *(none yet)* | — | — | — |
+| `web/http-check.sh` | `web` | Reusable HTTP request & status checker with `getopts`, validation, timeout, and `curl` error handling | `bash`, `curl` |
+| `web/test-http-check.sh` | `web` | Local mock HTTP server test suite for `http-check.sh` | `bash`, `curl`, `python3` |
