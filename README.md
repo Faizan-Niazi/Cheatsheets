@@ -19,6 +19,7 @@ Cheatsheets/
 ├── recon-and-networking/      # Nmap, ports, PCAPs & OSINT
 ├── web-and-sqli/              # Web exploits, CTF SQLi & custom lab payloads
 ├── system-and-access/         # Linux privesc, hash cracking & reverse shells
+├── scripts/                   # Reusable lab & CTF helper scripts (web, recon, automation)
 └── reference/                 # CTF tools & security glossary
 ```
 
