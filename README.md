@@ -42,8 +42,8 @@ Cheatsheets/
 | Cheatsheet | What's Inside |
 | :--- | :--- |
 | 💥 [Web Exploitation](web-and-sqli/web-exploitation.md) | Common web vulns, enumeration & exploitation patterns |
-| 💉 [SQL Injection (CTF)](web-and-sqli/sql-injection-ctf.md) | SQLite enum, blind OOB exfil (MSSQL `xp_dirtree` & Oracle `UTL_INADDR`) |
-| 🌶️ [SQLi Payloads Reference](web-and-sqli/sqli-payloads-reference.md) | Custom DVWA / PortSwigger payloads + Oracle, MSSQL, Postgres & MySQL cheat tables |
+| 💉 [SQL Injection (CTF)](web-and-sqli/sql-injection-ctf.md) | SQLite enum & blind `ORDER BY`/`CASE WHEN`, MySQL Union/Auth Bypass/Boolean/Time-Based, OOB exfil (MySQL, MSSQL, Oracle) |
+| 🌶️ [SQLi Payloads Reference](web-and-sqli/sqli-payloads-reference.md) | Custom DVWA/PortSwigger payloads, MySQL `LIKE`/UNION, SQLite quick ref, OOB `LOAD_FILE`/`xp_cmdshell` & listener cheat tables |
 
 ---
 
