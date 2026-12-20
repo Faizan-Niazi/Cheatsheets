@@ -58,3 +58,4 @@ Tip: Port 80/443 = web, 21 = FTP, 22 = SSH, 445 = SMB
 - HackTricks — https://book.hacktricks.wiki/
 - GTFOBins — https://gtfobins.github.io/
 - PortSwigger Academy — https://portswigger.net/web-security
+- PayloadsAllTheThings — https://github.com/swisskyrepo/PayloadsAllTheThings (SQLi, XSS, LFI, RCE, reverse shells, privesc payloads ka collection)
