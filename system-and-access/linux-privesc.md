@@ -25,6 +25,10 @@ sudo -l          # pehle check karo current user kya bina password sudo chala sa
 | `grep -rnw '/etc/' -e 'flag{' 2>/dev/null` | Flag pattern search |
 | `grep -rnw '/etc/' -e 'THM{' 2>/dev/null` | TryHackMe flag pattern |
 | `find / -writable -type f 2>/dev/null` | Writable files dhoondo (replace karke priv-esc) |
+| `find / -user $(whoami) -type f 2>/dev/null` | Current user ki owned files dhoondo |
+| `cat /proc/sys/kernel/unprivileged_userns_clone 2>/dev/null` | Check unprivileged user namespaces (kernel exploit surface) |
+| `cat /proc/sys/user/max_user_namespaces` | Max user namespaces (`0` = disabled) |
+| `netstat -tulpn` | Listening ports/services (`ss` ka alternative) |
 | `ps aux` | Saare running processes (poori system) |
 | `top` | Live resource usage monitor |
 | `cat /etc/crontab` | Scheduled (automated) jobs dekho |
@@ -70,7 +74,7 @@ Use case: Shell milne ke baad, manually har cheez check karne se pehle linpeas c
 
 ---
 
-## 6. String & File Analysis
+## 6. String, File & Binary Analysis
 
 ```bash
 strings <filename> | grep -iE "flag|ctf|pass|key"
@@ -80,8 +84,21 @@ strings -n 3 Tetrix.exe | less      # -n 3 = minimum 3 char strings
 ```bash
 exiftool <image.jpg>        # metadata nikalna
 binwalk -e <image.jpg>      # embedded/hidden files extract karna
+qpdf / zlib-flate           # PDF/compressed streams inspect/decompress
 gpg --show-keys --with-fingerprint key.asc
 ```
+
+### ELF Binary Inspection (Reverse Engineering / Pwn)
+```bash
+checksec --file=<binary>                                     # security protections check
+readelf -h <binary> | grep 'Entry point'                     # ELF header & entry point
+readelf -Ws <binary> | less                                  # function names / symbols
+nm <binary> | grep -E ' main$|_start'                        # main / _start symbols
+objdump -s -j .rodata <binary>                               # read-only strings/constants
+objdump -d -M intel <binary> | head -n 100                   # startup disassembly
+objdump -d -M intel <binary> | grep -E 'call|imul|xor|add|sub|div|idiv|cmp|jne|je'
+```
+Use case: Arithmetic aur conditional instructions quickly identify karne ke liye.
 
 ---
 

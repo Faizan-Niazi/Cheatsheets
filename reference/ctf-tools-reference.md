@@ -24,7 +24,8 @@ Tip: Port 80/443 = web, 21 = FTP, 22 = SSH, 445 = SMB
 | Tool | Use |
 |---|---|
 | **Dig/DNSRecon/DNSenum** | DNS records, subdomains |
-| **SMBClient/Enum4linux-ng** | Port 445 open → shares/info check |
+| **SMBClient/SMBMap/Enum4linux-ng** | Port 445 open → shares/info check |
+| **OpenVAS** | Automated vulnerability scanner |
 | **FTP client** | Port 21 open → anonymous access check |
 
 ## 4. Linux Shell & Password Investigation

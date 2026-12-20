@@ -62,7 +62,7 @@ Use case: Jab CTF mein sirf ek hash mile — pehle uska type identify karo (leng
 | Burp Suite Intruder | Web login brute force (GUI) |
 | Hashcat / John the Ripper | Offline hash cracking |
 | Have I Been Pwned | Leaked credentials check karna |
-| CrackStation | Online hash lookup |
+| CrackStation / md5hashing.net | Online hash lookup |
 
 ---
 

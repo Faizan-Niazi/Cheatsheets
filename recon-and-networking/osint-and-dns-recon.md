@@ -7,6 +7,7 @@ dig example.com MX              # mail servers
 dig +short txt ch whoami.cloudflare @1.1.1.1   # apni public info Cloudflare resolver se
 dnsrecon -d example.com
 dnsenum
+puredns / shuffledns            # fast subdomain resolution & bruteforcing
 nslookup
 whois
 ```
