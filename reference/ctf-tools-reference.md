@@ -59,3 +59,4 @@ Tip: Port 80/443 = web, 21 = FTP, 22 = SSH, 445 = SMB
 - GTFOBins — https://gtfobins.github.io/
 - PortSwigger Academy — https://portswigger.net/web-security
 - PayloadsAllTheThings — https://github.com/swisskyrepo/PayloadsAllTheThings (SQLi, XSS, LFI, RCE, reverse shells, privesc payloads ka collection)
+- ExplainShell — https://explainshell.com/ (kisi bhi complex Linux command aur uske flags ko visually break down karke samjhata hai)
